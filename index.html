@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HIME TEAM — Заявка в команду</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Иконки Discord и VK вместе справа -->
+  <div class="socials">
+    <a href="https://discord.gg/ТВОЙ_ИНВАЙТ" target="_blank" class="side-icon" title="Discord">
+      <i class="fa-brands fa-discord"></i>
+    </a>
+    <a href="https://vk.com/ТВОЯ_СТРАНИЦА" target="_blank" class="side-icon" title="VK">
+      <i class="fa-brands fa-vk"></i>
+    </a>
+  </div>
+
+  <main class="container">
+    <div class="card">
+      <h1 class="logo">HIME <span>TEAM</span></h1>
+      <p class="subtitle">Заявка в команду</p>
+
+      <form id="applicationForm">
+        <div class="field">
+          <label for="tgUsername">Ваш Telegram (username)</label>
+          <div class="input-wrap">
+            <span class="prefix">@</span>
+            <input type="text" id="tgUsername" name="tgUsername"
+                   placeholder="username" required minlength="3" maxlength="32">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="application">Заявка</label>
+          <textarea id="application" name="application"
+                    placeholder="Расскажите о себе, опыт, почему хотите в команду..."
+                    rows="5" required maxlength="1000"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <i class="fa-solid fa-paper-plane"></i> Отправить заявку
+        </button>
+
+        <p id="status" class="status"></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
